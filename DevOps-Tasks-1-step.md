@@ -17,7 +17,7 @@ Phase 1 (run on agent)
 
 В качестве MSBuild Arguments указываем
 
-> /p:DeployOnBuild=true /p:WebPublishMethod=Package /p:PackageAsSingleFile=true /p:PackageLocation="$(build.artifactstagingdirectory)"
+``` /p:DeployOnBuild=true /p:WebPublishMethod=Package /p:PackageAsSingleFile=true /p:PackageLocation="$(build.artifactstagingdirectory)"```
 
 Далее доюавляем шаг **Utility**
 
